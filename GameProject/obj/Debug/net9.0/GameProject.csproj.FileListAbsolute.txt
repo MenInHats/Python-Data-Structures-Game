@@ -1,0 +1,15 @@
+D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\bin\Debug\net9.0\GameProject.exe
+D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\bin\Debug\net9.0\GameProject.deps.json
+D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\bin\Debug\net9.0\GameProject.runtimeconfig.json
+D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\bin\Debug\net9.0\GameProject.dll
+D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\bin\Debug\net9.0\GameProject.pdb
+D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.GeneratedMSBuildEditorConfig.editorconfig
+D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.AssemblyInfoInputs.cache
+D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.AssemblyInfo.cs
+D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.csproj.CoreCompileInputs.cache
+D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.sourcelink.json
+D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.dll
+D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\refint\GameProject.dll
+D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.pdb
+D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.genruntimeconfig.cache
+D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\ref\GameProject.dll
