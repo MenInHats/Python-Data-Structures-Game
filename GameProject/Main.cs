@@ -6,9 +6,9 @@ namespace Main
     {
         static void Main(string[] args)
         {
-            // Create two players
-            Player player1 = new Player("Mark");
-            Player player2 = new Player("Zach");
+            // Create two players, Paramaters = Name, Weapon Action, Weapon Type
+            Player player1 = new Player("Mark", "slashes", "sword");
+            Player player2 = new Player("Zach", "throws", "axe");
 
             int winner = GameState(player1, player2);
 
@@ -72,10 +72,10 @@ namespace Main
         Weapon playerWeapon;
 
         // Player Constructor
-        public Player(string newName)
+        public Player(string newName, string wepaonAction, string weaponType)
         {
             name = newName;
-            playerWeapon = new Weapon();
+            playerWeapon = new Weapon(wepaonAction, weaponType);
         }
 
         public bool TakeDamage(int damage)
@@ -104,6 +104,12 @@ namespace Main
     {
         public string weaponType = "sword";
         public string weaponAction = "slashes";
+
+        public Weapon(string weaponAction, string weaponType)
+        {
+            this.weaponType = weaponType;
+            this.weaponAction = weaponAction;
+        }
 
         public void Strike(int damage, string playerName)
         {

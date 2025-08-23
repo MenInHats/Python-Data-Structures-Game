@@ -13,3 +13,18 @@ D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug
 D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.pdb
 D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.genruntimeconfig.cache
 D:\OTC CLASSES\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\ref\GameProject.dll
+C:\Main\Classwork\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\bin\Debug\net9.0\GameProject.exe
+C:\Main\Classwork\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\bin\Debug\net9.0\GameProject.deps.json
+C:\Main\Classwork\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\bin\Debug\net9.0\GameProject.runtimeconfig.json
+C:\Main\Classwork\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\bin\Debug\net9.0\GameProject.dll
+C:\Main\Classwork\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\bin\Debug\net9.0\GameProject.pdb
+C:\Main\Classwork\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Main\Classwork\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.AssemblyInfoInputs.cache
+C:\Main\Classwork\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.AssemblyInfo.cs
+C:\Main\Classwork\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.csproj.CoreCompileInputs.cache
+C:\Main\Classwork\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.sourcelink.json
+C:\Main\Classwork\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.dll
+C:\Main\Classwork\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\refint\GameProject.dll
+C:\Main\Classwork\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.pdb
+C:\Main\Classwork\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\GameProject.genruntimeconfig.cache
+C:\Main\Classwork\FA-CSC-210-H102\Python-Data-Structures-Game\GameProject\obj\Debug\net9.0\ref\GameProject.dll

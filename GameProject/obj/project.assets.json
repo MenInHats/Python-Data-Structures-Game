@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\OTC CLASSES\\FA-CSC-210-H102\\Python-Data-Structures-Game\\GameProject\\GameProject.csproj",
+      "projectUniqueName": "C:\\Main\\Classwork\\FA-CSC-210-H102\\Python-Data-Structures-Game\\GameProject\\GameProject.csproj",
       "projectName": "GameProject",
-      "projectPath": "D:\\OTC CLASSES\\FA-CSC-210-H102\\Python-Data-Structures-Game\\GameProject\\GameProject.csproj",
+      "projectPath": "C:\\Main\\Classwork\\FA-CSC-210-H102\\Python-Data-Structures-Game\\GameProject\\GameProject.csproj",
       "packagesPath": "C:\\Users\\ebbet\\.nuget\\packages\\",
-      "outputPath": "D:\\OTC CLASSES\\FA-CSC-210-H102\\Python-Data-Structures-Game\\GameProject\\obj\\",
+      "outputPath": "C:\\Main\\Classwork\\FA-CSC-210-H102\\Python-Data-Structures-Game\\GameProject\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\ebbet\\AppData\\Roaming\\NuGet\\NuGet.Config"
